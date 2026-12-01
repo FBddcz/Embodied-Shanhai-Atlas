@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>具身山海志</title><link>https://fbddcz.github.io/Embodied-Shanhai-Atlas/</link><description>具身智能行业资料库：公司、研究机构、模型、基准榜单、岗位与行业动态，每条附出处和核验日期。</description>
+  <item><title>[赛事] 自变量办第二届具亮计划黑客松，30 支队伍 48 小时提交 150 个具身任务</title><link>https://www.qbitai.com/2026/12/514038.html</link><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate></item>
+  <item><title>[合作] 百度智能云称已服务 70 多家具身企业，与壹零壹壹、潜界科技、普渡科技签约</title><link>https://www.qbitai.com/2026/11/513919.html</link><pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate></item>
+  <item><title>[发布] 诺因智能发布折叠双臂机器人 KNOWIN-X1，计划 2027 年量产进家庭</title><link>https://www.qbitai.com/2026/11/513654.html</link><pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate></item>
+  <item><title>[开源] 蚂蚁灵波开源 LingBot-Map 2.0 与 LingBot-Navi，称带跨任务空间记忆</title><link>https://www.qbitai.com/2026/11/513227.html</link><pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate></item>
+  <item><title>[发布] 一目科技宣布战略升级，构建触觉感知灵巧操作生态 YIMU xEco</title><link>https://www.qbitai.com/2026/11/513101.html</link><pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate></item>
   <item><title>[发布] 众擎在全球开发者大会开放自研大小脑，计划五年投入 10 亿元产业级生态支持</title><link>https://www.qbitai.com/2026/11/513352.html</link><pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate></item>
   <item><title>[赛事] DARPA 分诊挑战赛决赛落幕，马里兰大学 RoboScout 获 150 万美元大奖</title><link>https://spectrum.ieee.org/darpa-triage-challenge-final-robots</link><pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate></item>
   <item><title>[发布] 智元发布 AIMA 具身智能生态体系，灵心平台一年孵化超 3 万个智能体</title><link>https://www.qbitai.com/2026/11/512715.html</link><pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate></item>
   <item><title>[发布] 自变量机器人发布 WALL-OSS-1.0 具身基础模型，称 312 项真机任务零样本成功率 55.1%</title><link>https://www.qbitai.com/2026/11/512264.html</link><pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate></item>
   <item><title>[发布] RoboChallenge 发布 Zero 评测，11 个多模态大模型真机测试</title><link>https://www.qbitai.com/2026/11/511978.html</link><pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate></item>
-  <item><title>[其他] XDOF 测评：GPT-6.2 Astra 双臂任务平均成功率 41.2%</title><link>https://www.qbitai.com/2026/11/511779.html</link><pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate></item>
-  <item><title>[融资] Genesis AI 融资获英伟达、AMD 首次联投</title><link>https://www.qbitai.com/2026/11/510821.html</link><pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate></item>
-  <item><title>[融资] 印度 Humyn Labs 完成 4700 万美元 A 轮融资，Accel 领投</title><link>https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/</link><pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate></item>
-  <item><title>[赛事] TARS 团队获蚂蚁灵波首届具身大模型挑战赛冠军</title><link>https://www.qbitai.com/2026/11/510610.html</link><pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate></item>
-  <item><title>[融资] Genesis AI 完成 5 亿美元 A 轮融资，Khosla Ventures 领投</title><link>https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/</link><pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate></item>
   <item><title>[论文] DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses</title><link>https://fbddcz.github.io/Embodied-Shanhai-Atlas/paper-2611.34936.html</link><pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate></item>
   <item><title>[论文] MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References</title><link>https://fbddcz.github.io/Embodied-Shanhai-Atlas/paper-2611.34932.html</link><pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate></item>
   <item><title>[论文] One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics</title><link>https://fbddcz.github.io/Embodied-Shanhai-Atlas/paper-2611.34925.html</link><pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate></item>
