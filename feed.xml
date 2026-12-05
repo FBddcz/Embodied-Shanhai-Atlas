@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>具身山海志</title><link>https://fbddcz.github.io/Embodied-Shanhai-Atlas/</link><description>具身智能行业资料库：公司、研究机构、模型、基准榜单、岗位与行业动态，每条附出处和核验日期。</description>
+  <item><title>[开源] 腾讯 Robotics X 等开源分层具身架构 Hy-Embodied-Apexio-1.0，RoboTwin 2.0 平均成功率 79.4%</title><link>https://www.qbitai.com/2026/12/514888.html</link><pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate></item>
+  <item><title>[榜单] 破壳机器人 Poke-Aurora 在 Robocurve 真机榜 120 次试验中完成率 28.3%，称单模型第一</title><link>https://www.qbitai.com/2026/12/514914.html</link><pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[融资] 智元机器人称完成新一轮融资，规模数十亿元、估值超 600 亿元</title><link>https://finance.sina.com.cn/tech/roll/2026-12-02/doc-inkasuis9472347.shtml</link><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[上市] 微亿智造港股公开发售获约 1600 倍认购，预计 12 月 4 日挂牌</title><link>https://www.xhby.net/content/s6b0f9700e4b0b6554886714b.html</link><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[融资] Embo 完成 1.1 亿美元种子轮，a16z 领投并发布 350 亿参数机器人模型</title><link>https://www.techtarget.com/news/startup-emerges-from-stealth-to-build-robot-brains/876101/</link><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[发布] 均胜灵犀发布工业灵巧手 TeleHand Pro P21，21 个自由度、约 590 克</title><link>https://finance.eastmoney.com/a/202612023945226562.html</link><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[赛事] 自变量办第二届具亮计划黑客松，30 支队伍 48 小时提交 150 个具身任务</title><link>https://www.qbitai.com/2026/12/514038.html</link><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate></item>
+  <item><title>[发布] 九识智能高阶防御驾驶方案全量上车，称已交付超 3.5 万台无人车</title><link>https://www.qbitai.com/2026/12/514312.html</link><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate></item>
+  <item><title>[发布] 小米自驾团队公开技术报告 DriveFoundry，五项任务共享一套骨干</title><link>https://xiaomi-ev.github.io/Xiaomi-Drive-o1/</link><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[合作] 百度智能云称已服务 70 多家具身企业，与壹零壹壹、潜界科技、普渡科技签约</title><link>https://www.qbitai.com/2026/11/513919.html</link><pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate></item>
-  <item><title>[发布] 诺因智能发布折叠双臂机器人 KNOWIN-X1，计划 2027 年量产进家庭</title><link>https://www.qbitai.com/2026/11/513654.html</link><pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate></item>
-  <item><title>[开源] 蚂蚁灵波开源 LingBot-Map 2.0 与 LingBot-Navi，称带跨任务空间记忆</title><link>https://www.qbitai.com/2026/11/513227.html</link><pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate></item>
-  <item><title>[发布] 一目科技宣布战略升级，构建触觉感知灵巧操作生态 YIMU xEco</title><link>https://www.qbitai.com/2026/11/513101.html</link><pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate></item>
-  <item><title>[发布] 众擎在全球开发者大会开放自研大小脑，计划五年投入 10 亿元产业级生态支持</title><link>https://www.qbitai.com/2026/11/513352.html</link><pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate></item>
   <item><title>[论文] EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</title><link>https://fbddcz.github.io/Embodied-Shanhai-Atlas/paper-2612.04362.html</link><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[论文] EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying</title><link>https://fbddcz.github.io/Embodied-Shanhai-Atlas/paper-2612.04361.html</link><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[论文] AnyH: One Action-Chunking Policy for Any Execution Horizon</title><link>https://fbddcz.github.io/Embodied-Shanhai-Atlas/paper-2612.04360.html</link><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate></item>
