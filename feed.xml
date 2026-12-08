@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>具身山海志</title><link>https://fbddcz.github.io/Embodied-Shanhai-Atlas/</link><description>具身智能行业资料库：公司、研究机构、模型、基准榜单、岗位与行业动态，每条附出处和核验日期。</description>
+  <item><title>[融资] 鹿明机器人宣布完成数亿元 A+ 轮融资，中泰资本、锡洲国际、柯力传感等投资</title><link>https://finance.eastmoney.com/a/202612063948595010.html</link><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[发布] 逐际动力发布技能开发平台 LimX Skill Studio 与技能商城 LimX Skill Store</title><link>https://www.qbitai.com/2026/12/515122.html</link><pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[开源] 腾讯 Robotics X 等开源分层具身架构 Hy-Embodied-Apexio-1.0，RoboTwin 2.0 平均成功率 79.4%</title><link>https://www.qbitai.com/2026/12/514888.html</link><pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[榜单] 破壳机器人 Poke-Aurora 在 Robocurve 真机榜 120 次试验中完成率 28.3%，称单模型第一</title><link>https://www.qbitai.com/2026/12/514914.html</link><pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate></item>
@@ -9,7 +10,6 @@
   <item><title>[发布] 均胜灵犀发布工业灵巧手 TeleHand Pro P21，21 个自由度、约 590 克</title><link>https://finance.eastmoney.com/a/202612023945226562.html</link><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[赛事] 自变量办第二届具亮计划黑客松，30 支队伍 48 小时提交 150 个具身任务</title><link>https://www.qbitai.com/2026/12/514038.html</link><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[发布] 九识智能高阶防御驾驶方案全量上车，称已交付超 3.5 万台无人车</title><link>https://www.qbitai.com/2026/12/514312.html</link><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate></item>
-  <item><title>[发布] 小米自驾团队公开技术报告 DriveFoundry，五项任务共享一套骨干</title><link>https://xiaomi-ev.github.io/Xiaomi-Drive-o1/</link><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[论文] BO-VLA: Behavior Routing and Object Grounding for Compositional Generalization in Vision-Language-Action Models</title><link>https://fbddcz.github.io/Embodied-Shanhai-Atlas/paper-2612.09814.html</link><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[论文] Decoupling Spatial Memory in Navigation World Models</title><link>https://fbddcz.github.io/Embodied-Shanhai-Atlas/paper-2612.09794.html</link><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate></item>
   <item><title>[论文] Pinpointing Targets Beyond Line of Sight: Zero-Shot Wi-Fi Grounding for VLM Navigation</title><link>https://fbddcz.github.io/Embodied-Shanhai-Atlas/paper-2612.09771.html</link><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate></item>
